@@ -1,0 +1,55 @@
+* {
+  box-sizing: border-box;
+}
+
+h1 {
+  text-align: center;
+  background-color: aqua;
+  color: blue;
+  border-radius: 50px;
+  max-width: 80vw;
+  margin: 0 auto;
+}
+
+.container {
+  display: flex;
+  width: 100%;
+}
+
+.panel {
+  height: 80vh;
+  background-size: cover;
+  margin: 10px;
+  border-radius: 50px;
+  color: white;
+  cursor: pointer;
+  flex: 1;
+  position: relative;
+  transition: flex 2s;
+}
+
+.panel h3 {
+  position: absolute;
+  font-size: 24px;
+  margin: 0;
+  bottom: 20px;
+  left: 20px;
+  opacity: 0;
+  padding: 2px 20px;
+}
+
+.panel.active {
+  flex: 10;
+}
+
+.panel.active h3 {
+  opacity: 1;
+  transition: opacity 1s 2s;
+}
+
+@media (max-width: 720px) {
+  .panel:nth-of-type(4),
+  .panel:nth-of-type(5) {
+    display: none;
+  }
+}
